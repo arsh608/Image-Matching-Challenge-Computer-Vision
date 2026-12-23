@@ -1,0 +1,5 @@
+method,clustering,ARI,outlier_precision,outlier_recall,outlier_F1,n_images,n_pred_scenes,mean_inliers_same,mean_inliers_diff,mean_keypoints,seconds
+sift,cc,0.5988,0.5,1.0,0.6667,65,5,26.2,2.7,1997.1,90.0
+sift,louvain,0.7515,0.875,1.0,0.9333,65,4,26.2,2.7,1997.1,89.0
+orb,cc,0.486,0.3043,1.0,0.4667,65,1,11.3,4.1,2000.0,46.5
+orb,louvain,0.1916,0.3333,1.0,0.5,65,4,11.3,4.1,2000.0,48.9

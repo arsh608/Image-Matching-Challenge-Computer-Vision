@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# competition images: rebuild with source/prepare_dataset.py
+data/**/images/
+
+# weights, logs, generated files
+*.pth
+*.pt
+*.db
+*.log
+results/**/sparse/
+kaggle.json
+.env
+train_labels.csv

@@ -1,0 +1,4 @@
+{"id": "arsh23k0078/flexglue-pack", "title": "flexglue-pack", "code_file": "flexglue-pack.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true,
+ "dataset_sources": [], "competition_sources": [], "kernel_sources": [], "model_sources": [],
+ "docker_image": "gcr.io/kaggle-images/python@sha256:f4b6dd72d4ac48c76fbb02bce0798b80b284102886ad37e6041e9ab721dc8873"}

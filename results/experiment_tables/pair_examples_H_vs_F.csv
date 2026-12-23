@@ -1,0 +1,17 @@
+case,pair,method,raw,ratio_kept,model,inliers,inlier_ratio
+success_same_scene,img_0039.png-img_0044.png,sift,2000,337,F,314,0.932
+success_same_scene,img_0039.png-img_0044.png,sift,2000,337,H,65,0.193
+success_same_scene,img_0039.png-img_0044.png,orb,2000,171,F,138,0.807
+success_same_scene,img_0039.png-img_0044.png,orb,2000,171,H,51,0.298
+failure_same_scene,img_0001.png-img_0004.png,sift,2000,7,F,0,0.0
+failure_same_scene,img_0001.png-img_0004.png,sift,2000,7,H,5,0.714
+failure_same_scene,img_0001.png-img_0004.png,orb,2000,16,F,9,0.562
+failure_same_scene,img_0001.png-img_0004.png,orb,2000,16,H,5,0.312
+different_scene,img_0015.png-img_0026.png,sift,2000,34,F,20,0.588
+different_scene,img_0015.png-img_0026.png,sift,2000,34,H,15,0.441
+different_scene,img_0015.png-img_0026.png,orb,2000,4,F,0,0.0
+different_scene,img_0015.png-img_0026.png,orb,2000,4,H,4,1.0
+outlier,img_0024.png-img_0056.png,sift,2000,24,F,11,0.458
+outlier,img_0024.png-img_0056.png,sift,2000,24,H,7,0.292
+outlier,img_0024.png-img_0056.png,orb,2000,9,F,7,0.778
+outlier,img_0024.png-img_0056.png,orb,2000,9,H,4,0.444

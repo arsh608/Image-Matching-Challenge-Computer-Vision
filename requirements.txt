@@ -1,0 +1,9 @@
+# Tested with Python 3.13.2 on Windows 11 (CPU only, no GPU needed)
+opencv-python==4.12.0.88
+numpy==2.2.5
+pandas==2.2.3
+scikit-learn==1.6.1
+networkx==3.4.2
+matplotlib==3.10.1
+pycolmap==4.2.1        # COLMAP Python bindings, used only for the 3D reconstruction stage
+kaggle>=1.6            # only needed to re-download the dataset (prepare_dataset.py)
